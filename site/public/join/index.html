@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>加入天使用户群 · DayTap / 遇己 YuJee AI</title>
+  <style>
+    :root {
+      --bg: #FBFAF7;
+      --surface: #FFFFFF;
+      --sunken: #F3EFE7;
+      --ink: #1A1915;
+      --ink-2: #55534C;
+      --ink-3: #8A867C;
+      --accent: #D6422C;
+      --accent-soft: #FBF0EE;
+      --accent-line: #EBC5BE;
+      --line: #E5E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100svh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: calc(20px + env(safe-area-inset-top)) 18px calc(32px + env(safe-area-inset-bottom));
+    }
+    .top-bar {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+      color: var(--accent); margin-bottom: 6px;
+    }
+    h1 {
+      font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+      font-size: 26px; font-weight: 700; line-height: 1.3;
+    }
+    .sub { font-size: 14px; color: var(--ink-2); margin-top: 6px; line-height: 1.5; }
+    .product-tabs {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      margin-bottom: 16px;
+    }
+    .ptab {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-2);
+      border-radius: 10px;
+      padding: 12px 10px;
+      font-size: 15px; font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .ptab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(214,66,44,0.22);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 18px 18px;
+      text-align: center;
+      box-shadow: 0 10px 28px rgba(26,25,21,0.04);
+    }
+    .group-name { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .one-line { font-size: 14px; color: var(--ink-2); line-height: 1.55; margin-bottom: 14px; }
+    .sub-tabs {
+      display: flex; justify-content: center; gap: 8px;
+      margin-bottom: 14px; flex-wrap: wrap;
+    }
+    .stab {
+      border: 1px solid var(--line);
+      background: var(--sunken);
+      color: var(--ink-2);
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .stab.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-line);
+      color: var(--accent);
+    }
+    .qr-box {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+    #qr-img {
+      display: block;
+      width: min(68vw, 280px);
+      height: auto;
+      border-radius: 6px;
+    }
+    .tip { font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+    .valid {
+      display: inline-block;
+      font-size: 12.5px; color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-line);
+      padding: 4px 12px; border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .fallback {
+      margin-top: 10px; padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px; color: var(--ink-3); line-height: 1.6;
+    }
+    .fallback strong { color: var(--ink-2); }
+    .foot {
+      text-align: center; margin-top: 18px;
+      font-size: 12px; color: var(--ink-3);
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="top-bar">
+      <div class="kicker">PERMANENT ENTRY · 永久活码入口</div>
+      <h1>加入天使用户群</h1>
+      <p class="sub">本页网址永久不变，群二维码每 6 天自动刷新替换</p>
+    </header>
+
+    <div class="product-tabs" role="tablist">
+      <button class="ptab active" data-prod="daytap" type="button">DayTap 天使群</button>
+      <button class="ptab" data-prod="yujee" type="button">遇己 YuJee 天使群</button>
+    </div>
+
+    <section class="card">
+      <div class="group-name" id="g-name"></div>
+      <p class="one-line" id="g-desc"></p>
+      <div class="sub-tabs" id="sub-tabs"></div>
+      <div class="qr-box">
+        <img id="qr-img" src="" alt="群二维码" />
+      </div>
+      <div class="tip">长按识别或保存图片，微信扫码加入</div>
+      <div class="valid" id="g-valid"></div>
+      <div class="fallback" id="g-fallback"></div>
+    </section>
+
+    <footer class="foot">崔莹 Chris · 个人 AI 产品内测与共创社群</footer>
+  </main>
+
+  <script>
+  (function () {
+    // 每次群码快过期时，只需替换 qr/ 下的图片并更新下方 valid_until 日期即可，外层链接与二维码永久不变
+    var DATA = {
+      daytap: {
+        title: "DayTap · 天使用户群",
+        desc: "Apple Watch 抬腕一秒随手录音，多端 Agent 自动理出每日行动项（TestFlight 内测中）",
+        groups: [
+          {
+            label: "天使用户 1 群",
+            img: "qr/qr-daytap-wx-full.jpg",
+            updated: "2026-12-02",
+            valid_until: "2026-12-09"
+          }
+        ],
+        fallback: "若提示群满 200 人或二维码刚过期，请联系主理人微信 <strong>klscuicc</strong>（备注 DayTap）手动拉群。"
+      },
+      yujee: {
+        title: "遇己 YuJee AI · 一键画册生成天使用户群",
+        desc: "「在过去的影像里，重新遇见自己」——10 分钟把散落照片与故事排成专属纪念画册（yujeeai.com）",
+        groups: [
+          {
+            label: "天使用户 1 群",
+            img: "qr/qr-yujee-wx-full.jpg",
+            updated: "2026-12-02",
+            valid_until: "2026-12-09"
+          },
+          {
+            label: "小红书官方号（永久）",
+            img: "qr/qr-yujee-xhs-full.jpg",
+            updated: "永久有效",
+            valid_until: "永久有效"
+          }
+        ],
+        fallback: "若群满或二维码刚过期，可先关注小红书 <strong>yujee遇己（9515746496）</strong> 或加微信 <strong>klscuicc</strong>（备注 遇己）。"
+      }
+    };
+
+    var params = new URLSearchParams(location.search);
+    var curProd = DATA[params.get("g")] ? params.get("g") : "daytap";
+    var curIdx = 0;
+
+    var ptabs = Array.from(document.querySelectorAll(".ptab"));
+    var elName = document.getElementById("g-name");
+    var elDesc = document.getElementById("g-desc");
+    var elSub = document.getElementById("sub-tabs");
+    var elImg = document.getElementById("qr-img");
+    var elValid = document.getElementById("g-valid");
+    var elFallback = document.getElementById("g-fallback");
+
+    function render() {
+      var p = DATA[curProd];
+      var g = p.groups[curIdx] || p.groups[0];
+      ptabs.forEach(function (b) { b.classList.toggle("active", b.dataset.prod === curProd); });
+      elName.textContent = p.title;
+      elDesc.textContent = p.desc;
+      elImg.src = g.img + "?v=" + encodeURIComponent(g.updated);
+      elValid.textContent = g.valid_until === "永久有效"
+        ? "官方账号二维码 · 永久有效"
+        : "群码更新于 " + g.updated + " · " + g.valid_until + " 前有效";
+      elFallback.innerHTML = p.fallback;
+      elSub.innerHTML = "";
+      if (p.groups.length > 1) {
+        p.groups.forEach(function (item, idx) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "stab" + (idx === curIdx ? " active" : "");
+          btn.textContent = item.label;
+          btn.onclick = function () { curIdx = idx; render(); };
+          elSub.appendChild(btn);
+        });
+      }
+    }
+
+    ptabs.forEach(function (b) {
+      b.onclick = function () {
+        curProd = b.dataset.prod;
+        curIdx = 0;
+        history.replaceState(null, "", "?g=" + curProd);
+        render();
+      };
+    });
+
+    render();
+  })();
+  </script>
+</body>
+</html>
