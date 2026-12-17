@@ -1,6 +1,6 @@
 export const biography = {
-  "zh": "我是 Chris 崔莹，AI Builder、数据产品与增长实践者。在品友互动（深演智能）、滴滴、字节跳动火山引擎和马上消费金融积累了广告营销、数据平台与智能联络中心等 To B 产品经验，擅长把 AI 能力翻译成企业家和业务团队能上手做的事。2026 年起担任 Datawhale AI 夏令营讲师（科大讯飞 AI 开发者大赛赛题「电商内容智能生成与用户洞察」），获讲师认证。",
-  "en": "I’m Chris Cui, an AI builder working across data products and growth. My B2B product experience at iPinYou / DeepZero, DiDi, ByteDance Volcengine and Mashang Consumer Finance spans marketing, data platforms and intelligent contact centers. I turn AI capabilities into things business leaders and teams can put to use. Since 2026 I have served as an instructor at the Datawhale AI Summer Camp (iFLYTEK AI Developer Competition track on e-commerce content generation and user insight), certified as a Datawhale instructor."
+  "zh": "我是崔莹（Chris），10年互联网营销与数据产品经验，曾任品友互动（深演智能）、滴滴、字节跳动火山引擎，长期做消费品牌营销云、会员交易数据与增长产品；现任马上消费金融数据产品专家。自己用 AI 动手做了 20 多个小产品和开源工具，也是 Datawhale AI、豆包工作认证讲师，GrokBot / SpaceXAI 分享嘉宾。主理 AI 出海 / Coding 增长社区 GrowthCore、共建增长社区 Growthify，业余是鸭觅美食推荐官，也帮喜欢的餐厅做菜单和海报设计。",
+  "en": "I’m Chris Cui (崔莹), with 10 years of experience in internet marketing and data products across iPinYou (DeepZero), DiDi, ByteDance Volcengine and Mashang Consumer Finance, building consumer brand marketing clouds, membership transaction data systems and growth products. Hands-on in applied AI, I’ve built 20+ products and open-source tools, serve as a certified instructor for Datawhale AI and Doubao Work, and speak at GrokBot / SpaceXAI events. I run GrowthCore, co-build Growthify, review restaurants as a Yami food recommender, and design menus and posters for restaurants I love."
 };
 
 export const chapters = [
@@ -259,19 +259,51 @@ export const credentials = [
       "en": "Datawhale"
     },
     "date": "2026-10"
+  },
+  {
+    "id": "doubao-instructor",
+    "title": {
+      "zh": "豆包工作 · 认证培训讲师",
+      "en": "Doubao Work · Certified Trainer"
+    },
+    "detail": {
+      "zh": "面向企业业务团队与高校讲授 AI 办公协同与 Agent 工作流实战课程",
+      "en": "Hands-on training on AI office collaboration and Agent workflows for enterprise teams and universities"
+    },
+    "issuer": {
+      "zh": "豆包工作",
+      "en": "Doubao Work"
+    },
+    "date": "2026"
+  },
+  {
+    "id": "grokbot-speaker",
+    "title": {
+      "zh": "GrokBot / SpaceXAI Meetup · 分享嘉宾",
+      "en": "GrokBot / SpaceXAI Meetup · Featured Speaker"
+    },
+    "detail": {
+      "zh": "北京场《一个人带一队 Agent》与杭州千人场《一个 Bot，陪我走完北欧》主题分享",
+      "en": "Featured talks in Beijing (“One Person Leading a Team of Agents”) and Hangzhou (“Across the Nordics with One Bot”)"
+    },
+    "issuer": {
+      "zh": "GrokBot / SpaceXAI",
+      "en": "GrokBot / SpaceXAI"
+    },
+    "date": "2026-11"
   }
 ];
 
 export const formalBio = {
   "zh": {
     "heading": "正式简介",
-    "paragraph": "Chris 崔莹，AI Builder、数据产品与增长实践者，10 年互联网 To B 产品经验。先后任职品友互动（深演智能）、滴滴、字节跳动火山引擎（广告营销与数据方向）、马上消费金融，负责广告营销、数据平台与智能联络中心等数据产品，擅长把 AI 能力翻译成企业家和业务团队能上手做的事。2025 年 9 月起以 AI Builder 模式独立开发多款 AI 产品，并主理 AI 实践社群 GrowthCore、独立增长社区 Growthify 与播客 INLOOP。本科毕业于中国计量大学（微电子与工商管理双学位），中国人民大学统计学硕士。2026 年担任 Datawhale AI 夏令营讲师（科大讯飞 AI 开发者大赛「Skill 技能开发｜电商内容智能生成与用户洞察」赛题），获讲师认证。",
+    "paragraph": "崔莹（Chris Cui），10年互联网营销与数据产品经验，先后任职品友互动（深演智能）、滴滴、字节跳动火山引擎（广告营销与数据方向），长期深耕消费品牌营销云、会员交易数据与增长产品，现为马上消费金融数据产品专家。在 AI 应用方面，亲手用 AI 开发了 20 多个小产品与开源工具，担任 Datawhale AI 夏令营认证讲师、豆包工作认证讲师及 GrokBot / SpaceXAI 分享嘉宾。主理 AI 出海 / Coding 增长社区 GrowthCore、共建增长社区 Growthify 与视频播客 INLOOP。本科毕业于中国计量大学（微电子与工商管理双学位），中国人民大学统计学硕士。",
     "experienceHeading": "经历",
     "experience": [
-      "字节跳动 · 火山引擎（广告营销与数据方向）",
       "马上消费金融 · 数据产品专家",
+      "字节跳动 · 火山引擎（广告营销与数据方向）",
       "滴滴 · 产品",
-      "品友互动（深演智能）· 产品"
+      "品友互动（深演智能）· 消费品牌营销云与数据产品"
     ],
     "educationHeading": "教育",
     "education": [
@@ -281,25 +313,26 @@ export const formalBio = {
   },
   "en": {
     "heading": "Formal bio",
-    "paragraph": "Chris Cui is an AI builder and data product professional with ten years of B2B experience across iPinYou (DeepZero), DiDi, ByteDance Volcengine (advertising, marketing and data) and Mashang Consumer Finance, covering marketing, data platforms and intelligent contact centers. She turns AI capabilities into things business leaders and teams can put to use. Since September 2025 she has built AI products independently in an AI-builder mode, and runs the GrowthCore community for AI practitioners, the Growthify growth community and the INLOOP podcast. She holds a master’s degree in statistics from Renmin University of China and a bachelor’s degree from China Jiliang University (microelectronics with a business administration double degree). In 2026 she served as an instructor at the Datawhale AI Summer Camp for the iFLYTEK AI Developer Competition track on e-commerce content generation and user insight, and is a certified Datawhale instructor.",
+    "paragraph": "Chris Cui (崔莹) has ten years of experience in internet marketing and data products across iPinYou (DeepZero), DiDi, ByteDance Volcengine (advertising, marketing and data) and Mashang Consumer Finance, specializing in consumer brand marketing clouds, membership transaction data and growth products. In applied AI, she has built more than twenty products and open-source tools, serves as a certified instructor for Datawhale AI and Doubao Work, and speaks at GrokBot / SpaceXAI events. She runs GrowthCore, co-builds Growthify and hosts the INLOOP video podcast. She holds an M.S. in Statistics from Renmin University of China and dual bachelor’s degrees in Microelectronics and Business Administration from China Jiliang University.",
     "experienceHeading": "Experience",
     "experience": [
-      "ByteDance · Volcengine (advertising, marketing and data)",
       "Mashang Consumer Finance · Data product expert",
+      "ByteDance · Volcengine (advertising, marketing and data)",
       "DiDi · Product",
-      "iPinYou (DeepZero) · Product"
+      "iPinYou (DeepZero) · Marketing cloud & data products"
     ],
     "educationHeading": "Education",
     "education": [
       "Renmin University of China · M.S. in Statistics",
-      "China Jiliang University · B.Eng. Microelectronics with Business Administration double degree"
+      "China Jiliang University · B.Eng. Microelectronics + Business Administration double degree"
     ]
   }
 };
 
 export const profile = {
-  "name": "Chris 崔莹",
+  "name": "崔莹 Chris",
   "email": "chriscuiying@gmail.com",
+  "wechat": "klscuicc",
   "github": "https://github.com/flicy"
 };
 
@@ -311,7 +344,7 @@ export const projects = [
       "en": "FitCrew · BodyOS Lifestyle Coach"
     },
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -323,23 +356,15 @@ export const projects = [
       "en": "Product design and development"
     },
     "status": {
-      "zh": "V2 · 开源 · 持续迭代",
-      "en": "V2 · Open source · Active"
+      "zh": "内测迭代中 · 界面实录",
+      "en": "Private beta · Interface captures"
     },
-    "url": "https://flicy.github.io/cola-pages/fitcrew/",
+    "url": null,
     "linkLabel": {
       "zh": "打开产品",
       "en": "Open product"
     },
-    "links": [
-      {
-        "url": "https://github.com/flicy/fitcrew-agent",
-        "label": {
-          "zh": "GitHub 源码",
-          "en": "Source on GitHub"
-        }
-      }
-    ],
+    "links": [],
     "group": "products",
     "audience": {
       "zh": "希望长期建立饮食、运动和睡眠习惯的人，以及健康打卡群。",
@@ -427,7 +452,7 @@ export const projects = [
       "en": "Yujee · AI Photo Books"
     },
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -439,8 +464,8 @@ export const projects = [
       "en": "Product design and development"
     },
     "status": {
-      "zh": "Web 产品 · 早期版本",
-      "en": "Web product · Early version"
+      "zh": "已上线运营",
+      "en": "Live web product"
     },
     "url": "https://yujeeai.com/zh",
     "linkLabel": {
@@ -505,9 +530,184 @@ export const projects = [
         "captured": "2026-10-15"
       }
     ],
-    "updated": "2026-10-15",
-    "links": [],
+    "updated": "2026-11-28",
+    "links": [
+      {
+        "url": "https://outman.press/zh/examples",
+        "label": {
+          "zh": "官方样书集",
+          "en": "Sample books"
+        }
+      }
+    ],
     "mark": "Y·"
+  },
+  {
+    "id": "daytap",
+    "title": {
+      "zh": "DayTap · 腕上全天候主动记忆助手",
+      "en": "DayTap · Wrist-First Active Memory Assistant"
+    },
+    "group": "products",
+    "category": {
+      "zh": "产品",
+      "en": "Products"
+    },
+    "description": {
+      "zh": "Apple Watch 抬腕一秒录音，手机与桌面端自动提炼每日行动项与长期记忆。",
+      "en": "One-tap recording on Apple Watch with multi-device Agent synthesis into daily actions and long-term memory."
+    },
+    "audience": {
+      "zh": "高频开会的创业者、产品负责人、投资人、顾问与创作者。",
+      "en": "Founders, product leads, investors, consultants and creators in back-to-back conversations."
+    },
+    "problem": {
+      "zh": "日常灵感与线下对话转瞬即逝，传统录音工具只留音频却难自动转成当天的行动与沉淀。",
+      "en": "Fleeting ideas and in-person talks vanish quickly; plain voice recorders leave raw audio instead of structured next steps."
+    },
+    "workflow": {
+      "zh": "Apple Watch 抬腕即录 → 手机端高精度转写与说话人分离 → 提炼近两日待办与结构化纪要 → PC 端归档长期记忆。",
+      "en": "Raise wrist to record on Watch → transcribe with speaker separation on iPhone → extract 48-hour tasks and notes → archive to desktop memory."
+    },
+    "features": {
+      "zh": [
+        {
+          "title": "腕上零阻力采集",
+          "detail": "抬腕即录，不掏手机不打断当面交流节奏。"
+        },
+        {
+          "title": "本机声纹分离与行动提炼",
+          "detail": "离线说话人分离与结构化纪要生成，把对话直接变成待办与日历提醒。"
+        },
+        {
+          "title": "三端协同与隐私边界",
+          "detail": "手表采集、手机处理短期行动、PC 承接深度办公与本地隐私存储。"
+        }
+      ],
+      "en": [
+        {
+          "title": "Frictionless wrist capture",
+          "detail": "Start recording with a wrist raise without pulling out a phone mid-conversation."
+        },
+        {
+          "title": "Speaker separation & action items",
+          "detail": "Offline speaker diarization and structured summaries turn talks into concrete tasks and reminders."
+        },
+        {
+          "title": "Three-device privacy architecture",
+          "detail": "Watch captures, iPhone handles near-term actions, and desktop preserves local long-term memory."
+        }
+      ]
+    },
+    "status": {
+      "zh": "TestFlight 内测中 · 300+ 天使用户",
+      "en": "TestFlight Beta · 300+ early users"
+    },
+    "availability": {
+      "zh": "产品采用闭源研发，目前通过 Apple TestFlight 面向 300 余位天使用户持续内测迭代；如需体验可通过页面底部联系方式申请内测名额。",
+      "en": "Developed as a closed-source product currently in Apple TestFlight beta with 300+ early users; reach out via the contact section for beta access."
+    },
+    "screenshots": [],
+    "updated": "2026-11-28",
+    "role": {
+      "zh": "联合发起 · Watch 原型与产品架构",
+      "en": "Co-creator · Watch MVP & product architecture"
+    },
+    "url": null,
+    "linkLabel": {
+      "zh": "申请内测",
+      "en": "Request beta"
+    },
+    "links": [],
+    "mark": "DT"
+  },
+  {
+    "id": "word-atlas",
+    "title": {
+      "zh": "词光 Word Atlas · 一词一画雅思背词",
+      "en": "Word Atlas · Visual IELTS Vocabulary"
+    },
+    "group": "products",
+    "category": {
+      "zh": "产品",
+      "en": "Products"
+    },
+    "description": {
+      "zh": "7,298 个雅思核心词配原创插画、双语例句、英美发音与 FSRS 记忆算法复习。",
+      "en": "7,298 core IELTS words paired with original illustrations, bilingual examples, UK/US audio and FSRS spaced repetition."
+    },
+    "audience": {
+      "zh": "备战雅思与希望借助视觉图像建立英文词感的学习者。",
+      "en": "IELTS test-takers and learners who remember vocabulary better through visual association."
+    },
+    "problem": {
+      "zh": "纯文字词表枯燥易忘，死记中文释义很难在真实语境里反应出准确词义。",
+      "en": "Plain word lists are dry and easy to forget; memorizing isolated translations rarely builds real contextual recall."
+    },
+    "workflow": {
+      "zh": "免注册打开即学 → 看插画与例句建立词感 → 英美发音跟读 → FSRS 间隔重复巩固薄弱词。",
+      "en": "Open without signup → connect meaning via illustration and examples → listen to UK/US pronunciation → review via FSRS scheduling."
+    },
+    "features": {
+      "zh": [
+        {
+          "title": "7,298 词一词一画",
+          "detail": "覆盖雅思核心词库，每个单词配有独立视觉插画与中英例句。"
+        },
+        {
+          "title": "FSRS 科学抗遗忘",
+          "detail": "按熟悉度动态安排复习间隔，把时间花在真正没记住的词上。"
+        },
+        {
+          "title": "与 IELTS 7 学习台联动",
+          "detail": "免注册直达，与 12 周雅思学习工作台组成完整备考工具组。"
+        }
+      ],
+      "en": [
+        {
+          "title": "7,298 illustrated words",
+          "detail": "Covers core IELTS vocabulary with dedicated visual art and bilingual example sentences."
+        },
+        {
+          "title": "FSRS spaced repetition",
+          "detail": "Schedules reviews dynamically based on recall strength."
+        },
+        {
+          "title": "Paired with IELTS 7 Workspace",
+          "detail": "Works instantly in the browser without registration alongside the 12-week study workbench."
+        }
+      ]
+    },
+    "status": {
+      "zh": "已上线 · 开源可用",
+      "en": "Live · Open source"
+    },
+    "availability": {
+      "zh": "在线网站免注册即用，完整源码在 GitHub 公开开源（与搭档共创项目）。",
+      "en": "Available online with zero signup required; source code is open on GitHub (co-built with partner)."
+    },
+    "screenshots": [],
+    "updated": "2026-11-28",
+    "role": {
+      "zh": "产品共创与学习套件设计",
+      "en": "Product co-creation & study suite design"
+    },
+    "url": "https://guanlili.website/",
+    "linkLabel": {
+      "zh": "打开产品",
+      "en": "Open product"
+    },
+    "links": [
+      {
+        "url": "https://github.com/guanlili/word-atlas",
+        "label": {
+          "zh": "GitHub 源码",
+          "en": "Source on GitHub"
+        }
+      }
+    ],
+    "repository": "https://github.com/guanlili/word-atlas",
+    "mark": "WA"
   },
   {
     "id": "second-court",
@@ -567,12 +767,12 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "可交互 Demo · 模拟数据",
-      "en": "Interactive demo · Simulated data"
+      "zh": "交互原型 · 界面归档",
+      "en": "Interactive prototype · Archived"
     },
     "availability": {
-      "zh": "静态演示，AI 回答为预置内容；不接实时比赛数据，不代表 NBA 官方产品。",
-      "en": "A static demo with preset AI responses. No live match feed; no official NBA affiliation."
+      "zh": "静态演示原型，AI 回答为预置内容；代码仓已归档为私有，本页保留完整界面实录。",
+      "en": "Static interactive prototype with preset AI responses; repository is archived privately while interface captures remain here."
     },
     "screenshots": [
       {
@@ -585,26 +785,17 @@ export const projects = [
         "captured": "2026-10-15"
       }
     ],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://flicy.github.io/second-court/",
+    "url": null,
     "linkLabel": {
       "zh": "打开产品",
       "en": "Open product"
     },
-    "links": [
-      {
-        "url": "https://github.com/flicy/second-court",
-        "label": {
-          "zh": "GitHub 源码",
-          "en": "Source on GitHub"
-        }
-      }
-    ],
-    "repository": "https://github.com/flicy/second-court",
+    "links": [],
     "mark": "SC"
   },
   {
@@ -615,7 +806,7 @@ export const projects = [
     },
     "group": "products",
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -665,12 +856,12 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "公开实验版",
-      "en": "Public experiment"
+      "zh": "音乐实验 · 界面归档",
+      "en": "Music experiment · Interface archive"
     },
     "availability": {
-      "zh": "界面可体验；音乐生成依赖外部服务。项目页面原名「五月天城市唱片」，不代表官方合作或音乐版权授权。",
-      "en": "The interface is available; music generation depends on an external service. Previously titled “Mayday City Vinyl”; no official partnership or music-rights authorization is implied."
+      "zh": "小红书 Vibecoding 参赛实验作品，本页保留完整唱片交互界面截图归档；不代表官方合作或音乐版权授权。",
+      "en": "Vibecoding competition experiment with interface captures archived on this page; no official partnership or music-rights authorization is implied."
     },
     "screenshots": [
       {
@@ -683,12 +874,12 @@ export const projects = [
         "captured": "2026-10-15"
       }
     ],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://flicy.github.io/cola-pages/mayday-city-vinyl/",
+    "url": null,
     "linkLabel": {
       "zh": "打开产品",
       "en": "Open product"
@@ -703,7 +894,7 @@ export const projects = [
       "en": "Launch a Podcast"
     },
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -711,8 +902,8 @@ export const projects = [
       "en": "A saved workspace for podcast naming, logo feedback, platform materials and first-episode preparation."
     },
     "role": {
-      "zh": "产品设计与全栈开发（AI builder 模式）",
-      "en": "Product design and full-stack build (AI builder mode)"
+      "zh": "产品设计与独立开发",
+      "en": "Product design and engineering"
     },
     "status": {
       "zh": "网页 v0.3 · Skill 可下载",
@@ -793,7 +984,7 @@ export const projects = [
     },
     "group": "products",
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -891,7 +1082,7 @@ export const projects = [
     },
     "group": "products",
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -941,26 +1132,25 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "公开代码 · 实验项目",
-      "en": "Public code · Experiment"
+      "zh": "自用训练器 · 私有归档",
+      "en": "Personal trainer · Private repo"
     },
     "availability": {
-      "zh": "公开仓库可访问；录音需要浏览器麦克风权限，文稿生成和完整训练链路仍需按当前配置复核。",
-      "en": "The public repository is available. Recording needs browser microphone permission; transcript generation and the full practice flow still require validation with the current configuration."
+      "zh": "个人口语听译练习工具，源码仓现设为私有维护。",
+      "en": "Personal spoken-English interpretation trainer maintained in a private repository."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://github.com/flicy/shadow-interpret",
+    "url": null,
     "linkLabel": {
       "zh": "查看代码与安装说明",
       "en": "Code & installation"
     },
     "links": [],
-    "repository": "https://github.com/flicy/shadow-interpret",
     "mark": "SI"
   },
   {
@@ -1132,10 +1322,10 @@ export const projects = [
       "en": "Product exploration and development"
     },
     "status": {
-      "zh": "公开工作台 · 持续建设",
-      "en": "Public workbench · In progress"
+      "zh": "增长内容库 · 界面归档",
+      "en": "Growth workbench · Interface archive"
     },
-    "url": "https://flicy.github.io/growthos-workbench/",
+    "url": null,
     "linkLabel": {
       "zh": "打开产品",
       "en": "Open product"
@@ -1198,17 +1388,8 @@ export const projects = [
         "captured": "2026-10-15"
       }
     ],
-    "updated": "2026-10-15",
-    "links": [
-      {
-        "url": "https://github.com/flicy/growthos-workbench",
-        "label": {
-          "zh": "GitHub 源码",
-          "en": "Source on GitHub"
-        }
-      }
-    ],
-    "repository": "https://github.com/flicy/growthos-workbench",
+    "updated": "2026-11-28",
+    "links": [],
     "mark": "G·"
   },
   {
@@ -1527,12 +1708,12 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "开源工具 / Skill",
-      "en": "Open-source tool / Skill"
+      "zh": "全链路 SOP · 按项目交付",
+      "en": "Event SOP · Delivered per project"
     },
     "availability": {
-      "zh": "公开仓库提供安装与使用方式；需要在兼容的 Agent 或本地环境中运行。",
-      "en": "The public repository provides installation and usage instructions; run it in a compatible Agent or local environment."
+      "zh": "已升级为线下活动与直播五阶段全链路 SOP（event-agent），面向社群与企业按项目内嵌交付，本页保留示例界面。",
+      "en": "Upgraded into a five-stage offline & livestream SOP (event-agent) delivered to communities and enterprise teams; sample captures are archived here."
     },
     "screenshots": [
       {
@@ -1545,18 +1726,17 @@ export const projects = [
         "captured": "2026-10-15"
       }
     ],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "工作流设计与开发",
       "en": "Workflow design and development"
     },
-    "url": "https://github.com/flicy/prepare-livestream-event",
+    "url": null,
     "linkLabel": {
-      "zh": "查看代码与安装说明",
-      "en": "Code & installation"
+      "zh": "查看详情",
+      "en": "View details"
     },
     "links": [],
-    "repository": "https://github.com/flicy/prepare-livestream-event",
     "mark": "LL"
   },
   {
@@ -1697,26 +1877,25 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "开源工具 / Skill",
-      "en": "Open-source tool / Skill"
+      "zh": "开发底座 Skill · 自用维护",
+      "en": "Dev utility Skill · Private repo"
     },
     "availability": {
-      "zh": "公开仓库提供安装与使用方式；需要在兼容的 Agent 或本地环境中运行。",
-      "en": "The public repository provides installation and usage instructions; run it in a compatible Agent or local environment."
+      "zh": "本地开发环境治理 Skill，当前作为内部工程底座维护。",
+      "en": "Local macOS storage governance Skill maintained privately for daily development."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "工作流设计与开发",
       "en": "Workflow design and development"
     },
-    "url": "https://github.com/flicy/disk-scan-cleanup",
+    "url": null,
     "linkLabel": {
-      "zh": "查看代码与安装说明",
-      "en": "Code & installation"
+      "zh": "查看详情",
+      "en": "View details"
     },
     "links": [],
-    "repository": "https://github.com/flicy/disk-scan-cleanup",
     "mark": "MD"
   },
   {
@@ -1734,17 +1913,17 @@ export const projects = [
       "en": "Preview one draft for Xiaohongshu, X and Jike, then copy each adapted version."
     },
     "role": {
-      "zh": "独立设计与开发",
-      "en": "Independent design and development"
+      "zh": "设计与开发",
+      "en": "Design and development"
     },
     "status": {
-      "zh": "公开代码 · 自用工具",
-      "en": "Public code · Personal tool"
+      "zh": "内容提效底座 · 自用工具",
+      "en": "Content formatter · Internal tool"
     },
-    "url": "https://github.com/flicy/crosspost",
+    "url": null,
     "linkLabel": {
-      "zh": "查看代码与安装说明",
-      "en": "Code & installation"
+      "zh": "查看详情",
+      "en": "View details"
     },
     "group": "tools",
     "audience": {
@@ -1794,9 +1973,8 @@ export const projects = [
       "en": "The public version centers on previews and copying. Direct publishing for Xiaohongshu and Jike is labeled “in development”; a verified three-platform autopublishing flow is not claimed."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "links": [],
-    "repository": "https://github.com/flicy/crosspost",
     "mark": "C·"
   },
   {
@@ -1849,34 +2027,25 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "公开手册",
-      "en": "Public handbook"
+      "zh": "模型选型手册 · 内部归档",
+      "en": "Model handbook · Archived"
     },
     "availability": {
-      "zh": "内容是学习手册，模型与价格会变化，使用前需以服务商当前信息为准。",
-      "en": "A learning handbook; model availability and prices change and should be checked with the current provider."
+      "zh": "模型与 Provider 选型参考手册，已并入内部增长工作台维护。",
+      "en": "Model and provider reference handbook consolidated into the internal workbench."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://flicy.github.io/dsh-model-atlas/",
+    "url": null,
     "linkLabel": {
-      "zh": "打开产品",
-      "en": "Open product"
+      "zh": "查看详情",
+      "en": "View details"
     },
-    "links": [
-      {
-        "url": "https://github.com/flicy/dsh-model-atlas",
-        "label": {
-          "zh": "GitHub 源码",
-          "en": "Source on GitHub"
-        }
-      }
-    ],
-    "repository": "https://github.com/flicy/dsh-model-atlas",
+    "links": [],
     "mark": "DM"
   },
   {
@@ -1929,34 +2098,25 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "公开教程",
-      "en": "Public tutorial"
+      "zh": "实战教程 · 课件归档",
+      "en": "Hands-on tutorial · Course archive"
     },
     "availability": {
-      "zh": "这是教程与实践记录，独立于 Cola 产品本身。",
-      "en": "A tutorial and practice record, distinct from the Cola product itself."
+      "zh": "个人搭建实战记录与教学讲义，独立于 Cola 产品本身，现用于线下工作坊与社群分享。",
+      "en": "Hands-on building notes used in workshops and community sessions, independent of the Cola product itself."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://flicy.github.io/cola-tutorial/",
+    "url": null,
     "linkLabel": {
-      "zh": "打开产品",
-      "en": "Open product"
+      "zh": "查看详情",
+      "en": "View details"
     },
-    "links": [
-      {
-        "url": "https://github.com/flicy/cola-tutorial",
-        "label": {
-          "zh": "GitHub 源码",
-          "en": "Source on GitHub"
-        }
-      }
-    ],
-    "repository": "https://github.com/flicy/cola-tutorial",
+    "links": [],
     "mark": "BW"
   },
   {
@@ -1967,7 +2127,7 @@ export const projects = [
     },
     "group": "products",
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -2009,26 +2169,25 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "公开代码 · 旅行工具",
-      "en": "Public code · Travel utility"
+      "zh": "旅行小工具 · 私有归档",
+      "en": "Travel utility · Archived"
     },
     "availability": {
-      "zh": "公开代码是一份个人旅行模板。使用时先按自己的行程替换物品与备注，行李和入境要求需自行核对当次规定。",
-      "en": "The public code is a personal-trip template. Replace items and notes for your own trip, and check the current baggage and entry requirements separately."
+      "zh": "新西兰南岛自驾出发前自制的浏览器勾选清单，源码已转私有归档。",
+      "en": "Browser packing checklist built before a solo South Island New Zealand road trip; archived privately."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://github.com/flicy/nz-packing",
+    "url": null,
     "linkLabel": {
-      "zh": "查看代码与安装说明",
-      "en": "Code & installation"
+      "zh": "查看详情",
+      "en": "View details"
     },
     "links": [],
-    "repository": "https://github.com/flicy/nz-packing",
     "mark": "NZ"
   },
   {
@@ -2039,7 +2198,7 @@ export const projects = [
     },
     "group": "products",
     "category": {
-      "zh": "独立产品",
+      "zh": "产品",
       "en": "Products"
     },
     "description": {
@@ -2089,26 +2248,25 @@ export const projects = [
       ]
     },
     "status": {
-      "zh": "公开代码 · 可生成离线试玩",
-      "en": "Public code · Offline demo generator"
+      "zh": "社交小游戏 · 离线试玩归档",
+      "en": "Social mini-game · Archived"
     },
     "availability": {
-      "zh": "在线房间需要后端部署；AI 判词是可选项，未配置时可使用模板。",
-      "en": "Online rooms need a deployed backend. AI verdict copy is optional; templates work without it."
+      "zh": "美食梗社交识图小游戏，支持单文件离线试玩生成，代码仓现设为私有归档。",
+      "en": "Timed roast-goose image challenge with single-file offline demo support; repository archived privately."
     },
     "screenshots": [],
-    "updated": "2026-10-15",
+    "updated": "2026-11-28",
     "role": {
       "zh": "产品设计与开发",
       "en": "Product design and development"
     },
-    "url": "https://github.com/flicy/ham-king-battle",
+    "url": null,
     "linkLabel": {
-      "zh": "查看代码与安装说明",
-      "en": "Code & installation"
+      "zh": "查看详情",
+      "en": "View details"
     },
     "links": [],
-    "repository": "https://github.com/flicy/ham-king-battle",
     "mark": "RG"
   },
   {
