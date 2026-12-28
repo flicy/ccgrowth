@@ -31,7 +31,7 @@ export function mountHome(base){
  <h1>Chris Cui<span>.</span></h1>
  <h2>${l('崔莹 · 数据产品与 AI 增长','Data products & AI growth')}</h2>
  <p>${l('我在马上消费金融做数据产品，也在业余时间开发 AI 应用。我做了把照片编成书的遇己，也主理 GrowthCore、共建 Growthify，和创业者一起探索海外增长。','I build data products at Mashang Consumer Finance and make AI apps after hours. I created Yujee for photo books, run GrowthCore and co-build Growthify to explore international growth with founders.')}</p>
- <div class="studio-actions"><a class="studio-button" href="#work">${l('探索作品','Explore work')} ↓</a><a href="#about">${l('关于我','About me')} ↗</a></div></div>
+ <div class="studio-actions"><a class="studio-button" href="#work">${l('探索作品','Explore work')} ↓</a><a href="#about">${l('关于我','About me')} ↗</a><a href="${base}local-ai-lab/">Local AI Lab ↗</a></div></div>
  ${orbit(projects,lang,href,t,esc)}
  </section>
  <div class="legend">${areas.map(([key,zh,en,color])=>{
