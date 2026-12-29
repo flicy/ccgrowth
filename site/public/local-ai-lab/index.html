@@ -83,6 +83,11 @@ python lab.py qwen</code></pre><a href="https://github.com/flicy/local-ai-lab/bl
 <tr><th scope="row">错栏</th><td>6</td><td>6</td><td>0</td></tr>
 <tr><th scope="row">格式不合规</th><td>4</td><td>0</td><td>0</td></tr></tbody></table></div>
 <p>改对的 10 题中，4 题原先格式不合规，6 题选错了栏目。再扣掉 3 题退步，净增 7 题。单独约束输出能追回多少分，还需要新题对照。<a href="https://github.com/flicy/local-ai-lab/blob/main/scripts/compare_routes.py">用 Python 复算这张表 ↗</a></p>
+<aside id="field-test"><h3>同样提到分词器，这两题该去哪一栏？</h3>
+<p>甲　离线启动缺了 tokenizer 配置，要核对哪些文件？<br>乙　换了分词器，如何比较同一批题的正确率？</p>
+<details><summary>展开预期标签与 Mac mini 补测结果</summary>
+<p>甲问如何启动，归部署。乙问怎样比较，归评测。基座都答对了，加 LoRA 后两题都答评测。在针对错题设计的 6 道新题中，基座答对 5 道，加 LoRA 后答对 4 道。这组题只用于排查，不合入前面的 32 题。</p>
+<p><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/field-test.md">查看六题明细和复现脚本 ↗</a></p></details></aside>
 <h3>带三个问题读原文</h3>
 <div class="road">
 <b>训练</b><p><a href="https://arxiv.org/abs/2404.06395">Shengding Hu、Yuge Tu 等的 MiniCPM 论文</a>怎样用小规模实验做选择？回看我的日志，第 80 步验证损失更低，但我每 48 步才保存一次权重。下一次要先定好怎么选模型。</p>
