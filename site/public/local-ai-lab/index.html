@@ -6,6 +6,27 @@
 <link rel="icon" href="../assets/mark.svg">
 <style>
 *{box-sizing:border-box}html{scroll-padding:16px}body{--blue:#354ca2;--ink:#231e54;--rule:#d5dbf0;--green:#5be3b4;margin:auto;color:var(--ink);background:linear-gradient(125deg,#fff,#e7edff) no-repeat top/100% 555px,#f8f9ff;font:16px/1.8 Ubuntu,Arial,"PingFang SC",sans-serif}main,header,footer{width:min(1130px,89%);margin:auto}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}header,footer,nav,.brand,.eyebrow,.filters{display:flex;align-items:center;gap:22px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:24px 0}.brand{font-weight:bold;letter-spacing:-.7px;gap:9px;font-size:22px;color:var(--ink)}header{border-bottom:1px solid var(--rule)}nav,footer{font-size:14px}h1,h2,h3,p,figure{margin:0}h1,h2{letter-spacing:-.055em;line-height:1.12}h1{font-size:clamp(50px,6vw,84px);margin:24px 0}h1 span{color:#4962ce}h2{font-size:clamp(31px,4vw,46px);margin:12px 0 24px}h3{margin:28px 0 8px;font-size:22px}p,li{color:#424c74}p+p{margin-top:14px}.eyebrow{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.09em;color:var(--blue);gap:9px}.eyebrow:before{content:"";width:9px;height:9px;border-radius:100%;background:#13ba86}.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center;min-height:465px;padding:58px 0}.hero p{max-width:29em;font-size:18px}.cta,button{border:0;border-radius:30px;font:inherit;font-size:14px;cursor:pointer;padding:10px 19px;display:inline-block}.cta{margin-top:28px;color:white;background:var(--ink)}figure{padding:30px;background:#222454;color:white;border-radius:24px;box-shadow:0 14px 50px #2039871c}figure .eyebrow,figcaption{color:#cbd2fa}figure strong{font:600 clamp(38px,4vw,60px)/1.3 Arial;display:block;letter-spacing:-.05em;margin:12px 0}figure span,figure b{color:var(--green)}.bars{display:grid;grid-template-columns:48px 1fr 60px;align-items:center;gap:14px 10px;font-size:14px}.bars div{background:#3f4378;border-radius:4px;overflow:hidden}.bars i{display:block;height:7px;background:#9dabf3;width:var(--before)}.bars i+i{background:var(--green);margin-top:3px;width:var(--after)}figcaption{font-size:13px;margin-top:18px}.block{border-top:1px solid var(--rule);padding:56px 0;display:grid;grid-template-columns:24% minmax(0,1fr);gap:6%}.aside{padding-top:8px}.aside p{font-size:14px;margin:12px 0}article{max-width:750px}article h2{line-height:1.32}article p{font-size:17px;line-height:1.95}strong{color:inherit}.scroller{overflow:auto}table{font-size:14px;border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--rule);padding:11px 6px}th{color:#52629a}td:first-child{padding-right:15px}tr[data-change=loss] td:last-child{color:#aa4037}tr[data-change=gain] td:last-child{color:#007753}button{background:#e8edff;color:#354ca2;padding:7px 14px}button[aria-pressed=true]{background:var(--ink);color:white}.filters{gap:7px;margin:20px 0}.case{height:350px;border-block:1px solid var(--rule)}.case thead{position:sticky;top:0;background:#edf1ff}.case td:not(:first-child){white-space:nowrap}pre{overflow:auto;color:white;background:#222454;border-radius:12px;padding:18px;font-size:14px}.road{display:grid;grid-template-columns:auto 1fr;gap:14px 26px}.road b{font-size:14px;color:var(--blue)}footer{border-top:1px solid var(--rule)}@media(max-width:800px){.hero,.block{grid-template-columns:1fr;gap:26px;padding:34px 0}.aside p{display:none}nav{gap:15px}figure{padding:22px}header{gap:12px}body{background-size:100% 840px}table{font-size:13px}.case table{min-width:470px}.hero p,article p{font-size:16px}.road{gap:16px}header .brand{font-size:20px}}
+
+#lora-check{margin:32px 0;padding:clamp(14px,3vw,26px);border-radius:18px;background:#f4f6ff;border:1px solid var(--rule)}
+#lora-check h3{margin:10px 0;line-height:1.4}
+#lora-check p{font-size:15px;line-height:1.7;margin:12px 0}
+#lora-check .eyebrow{color:#364da1}
+.val-scroll{margin:14px 0 6px;overflow:auto}
+.val-scroll svg{display:block;width:100%;min-width:330px}
+#lora-check fieldset{margin:0;padding:0;border:0;min-width:0}
+#lora-check legend{font-size:14px;padding:0;margin-bottom:8px}
+.steps{display:grid;gap:5px;grid-template-columns:repeat(7,1fr)}
+.steps label{position:relative;cursor:pointer}
+.steps input{position:absolute;opacity:0;width:1px;height:1px}
+.steps span{background:white;text-align:center;border:1px solid #ccd4ef;display:block;border-radius:8px;padding:7px 0;font-weight:650;font-variant-numeric:tabular-nums}
+.steps input:checked+span{background:#231e54;color:white;border-color:#231e54}
+.steps input:focus-visible+span{outline:3px solid #c55426;outline-offset:1px}
+.timing{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+.timing>div{padding:clamp(10px,2vw,18px);background:white;border-radius:12px}
+.timing>div+div{background:#d6f7eb;color:#154c41}
+.timing small,.timing span{display:block;font-size:14px;line-height:1.6}
+.timing strong{display:block;font-size:clamp(16px,2vw,23px);margin:5px 0;line-height:1.35}
+@media(max-width:520px){.timing{grid-template-columns:1fr}.val-scroll svg{min-width:0}.val-scroll text{font-size:15px}.steps span{font-size:14px}}
 </style></head><body>
 <header><a href="../" class="brand"><img src="../assets/mark.svg" width="32" alt="">CCGrowth</a><nav><a href="#log">实验日志</a><a href="#cases">错题本</a><a href="#road">路线</a><a href="daily.html">84 天共学</a><a href="#research">研究导读</a><a href="https://github.com/flicy/local-ai-lab">GitHub ↗</a></nav></header>
 <main>
@@ -27,7 +48,7 @@
 <tr><td>Qwen2.5-0.5B-Instruct</td><td>28/32</td><td>16/32</td><td>52 ms</td></tr>
 <tr><td>Qwen + LoRA</td><td>32/32</td><td>23/32</td><td>62 ms</td></tr></tbody></table></div>
 <p>MiniCPM 常直接回答问题，或把四个候选词都列出来。对人有用的解释，到只接受一个标签的程序里就会失败。这里只比较同一提示、各自聊天模板、最多 10 个生成 token 下的严格匹配。耗时也受输出长度影响，不能据此给通用能力排座次。</p>
-<h3>96 步以后，连普通问题也被分栏了</h3><p>训练冻结了 Qwen 基座，在最后 12 层更新约 220 万个 LoRA 参数。验证损失从 6.254 降到 0.109，第 80 步曾低至 0.051。我保留预设的第 96 步作为本次结果。验证题少，下一轮需要新题检验稳定性。</p>
+<h3>96 步以后，连普通问题也被分栏了</h3><p>训练冻结了 Qwen 基座，在最后 12 层更新约 220 万个 LoRA 参数。在最后一轮更新前，验证损失是 0.109。重载更新后的存档再测，得到 0.156292。上面的分类成绩采用预设的 96 次更新存档。验证题少，下一轮需要新题检验稳定性。</p>
 <p>再让模型解释为什么训练集和测试集要分开，微调版只回了两个字，“微调”。所以在本地原型里，适配器只建议栏目。关键词检索仍然跨栏目查找，原模型负责摘句。摘句和原文对不上，就显示整张卡片。</p>
 <h3>复现一次</h3><pre><code>git clone https://github.com/flicy/local-ai-lab.git
 cd local-ai-lab
@@ -35,7 +56,23 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/download.py
-python lab.py qwen</code></pre><a href="https://github.com/flicy/local-ai-lab/blob/main/README.zh-CN.md">继续训练并启动技术笔记助手 ↗</a></article></section>
+python lab.py qwen</code></pre><a href="https://github.com/flicy/local-ai-lab/blob/main/README.zh-CN.md">继续训练并启动技术笔记助手 ↗</a><aside id="lora-check">
+<div class="eyebrow">LORA　/　动手核对一次存档</div>
+<h3>第 96 行里的数，能写到第 96 步的模型上吗？</h3>
+<p>看同一轮训练的两个时间点。验证在当次更新前运行，文件在更新后保存。选一行，看看你手里究竟有没有对应的权重。</p>
+<div class="val-scroll"><svg viewBox="0 0 540 196" role="img" aria-label="七次验证的损失曲线，横轴为已完成更新次数，纵轴为对数刻度。最低的日志读数出现在 79 次更新后。">
+<g fill="#465680" font-size="12"><text x="9" y="13">验证损失 · 对数刻度</text><text x="533" y="192" text-anchor="end">已完成更新次数</text><path stroke="#d8dff5" d="M48 36.53 H529"/><text x="40" y="40.53" text-anchor="end">5</text><path stroke="#d8dff5" d="M48 76.02 H529"/><text x="40" y="80.02" text-anchor="end">1</text><path stroke="#d8dff5" d="M48 115.51 H529"/><text x="40" y="119.51" text-anchor="end">0.2</text><path stroke="#d8dff5" d="M48 149.52 H529"/><text x="40" y="153.52" text-anchor="end">0.05</text><text x="52.0" y="173" text-anchor="middle">0</text><text x="125.44" y="173" text-anchor="middle">15</text><text x="203.77" y="173" text-anchor="middle">31</text><text x="282.1" y="173" text-anchor="middle">47</text><text x="360.44" y="173" text-anchor="middle">63</text><text x="438.77" y="173" text-anchor="middle">79</text><text x="517.1" y="173" text-anchor="middle">95</text></g>
+<path d="M52.0 31.04 L125.44 104.68 L203.77 92.78 L282.1 102.56 L360.44 121.76 L438.77 149.04 L517.1 130.4" fill="none" stroke="#384da9" stroke-width="2.5" stroke-linejoin="round"/>
+<g fill="#384da9" stroke="white" stroke-width="2"><circle cx="52.0" cy="31.04" r="5.4"/><circle cx="125.44" cy="104.68" r="5.4"/><circle cx="203.77" cy="92.78" r="5.4"/><circle cx="282.1" cy="102.56" r="5.4"/><circle cx="360.44" cy="121.76" r="5.4"/><circle cx="438.77" cy="149.04" r="5.4"/><circle cx="517.1" cy="130.4" r="5.4"/></g>
+<circle id="val-mark" cx="517.1" cy="130.4" r="8.7" stroke="#b64c22" fill="none" stroke-width="2.7"/>
+</svg></div>
+<fieldset><legend>选取终端中的 val 行号</legend><div class="steps"><label><input type="radio" name="val-step" value="1"><span>1</span></label><label><input type="radio" name="val-step" value="16"><span>16</span></label><label><input type="radio" name="val-step" value="32"><span>32</span></label><label><input type="radio" name="val-step" value="48"><span>48</span></label><label><input type="radio" name="val-step" value="64"><span>64</span></label><label><input type="radio" name="val-step" value="80"><span>80</span></label><label><input type="radio" name="val-step" value="96" checked><span>96</span></label></div></fieldset>
+<div id="val-output" aria-live="polite"><div class="timing"><div><small>① 验证时已更新</small><strong id="completed">95 次</strong><span id="before-val">验证损失 0.109</span></div><div><small>② 本次更新完成</small><strong id="saved">96 次 · 有存档</strong><span id="after-val">重载损失 0.156292</span></div></div>
+<p id="interpret">第 96 次更新改变了权重。这两次测量使用同样的 16 道验证题。</p></div>
+<p>曲线只画终端中的 7 个验证点。两个存档的重测值单独展示。每批更新一次，版本为 MLX LM 0.32.2。</p>
+<a href="https://github.com/flicy/local-ai-lab/blob/main/docs/lora-practice.md">在自己的 Mac 上跑 8 步 →</a>　<a href="daily.html#d38">第 6 周练习</a>
+</aside>
+</article></section>
 <section id="cases" class="block"><div class="aside"><div class="eyebrow">02 / 错题本</div><p>固定测试集 · 32 题<br>只去掉首尾空白</p></div><div><h2>把总分拆开看</h2><p>10 道从错到对，3 道从对到错。浏览每道题，看看你会怎样分栏。</p>
 <div class="filters"><button value="loss" aria-pressed="true">改错了 3</button><button value="gain" aria-pressed="false">改对了 10</button><button value="all" aria-pressed="false">全部 32</button></div>
 <div class="scroller case" tabindex="0" aria-label="逐题对照"><table><thead><tr><th>问题</th><th>参考</th><th>原模型</th><th>微调后</th></tr></thead><tbody><tr data-change="loss"><td>如何排除考试题在训练时已经出现过</td><td>评测</td><td>评测</td><td>微调 ×</td></tr>
@@ -91,7 +128,7 @@ python lab.py qwen</code></pre><a href="https://github.com/flicy/local-ai-lab/bl
 <aside id="chat-template"><h3>同样是 96 个 token，为什么答案变了？</h3><p>把同一句分栏规则从系统消息移到用户消息。第 4 题的输入长度没变，微调模型的答案却从「微调」变成了「评测」。选一道题，在四种输入之间切换，对照原始编号和回答。</p><p><a href="template.html">打开第 2 天的交互练习 →</a></p></aside>
 <h3>带三个问题读原文</h3>
 <div class="road">
-<b>训练</b><p><a href="https://arxiv.org/abs/2404.06395">Shengding Hu、Yuge Tu 等的 MiniCPM 论文</a>怎样用小规模实验做选择？回看我的日志，第 80 步验证损失更低，但我每 48 步才保存一次权重。下一次要先定好怎么选模型。</p>
+<b>训练</b><p><a href="https://arxiv.org/abs/2404.06395">Shengding Hu、Yuge Tu 等的 MiniCPM 论文</a>怎样用小规模实验做选择？回看我的日志，完成 79 次更新时的验证损失最低，但我每 48 次更新才保存一次权重。下一次要先定好怎么选模型。</p>
 <b>评测</b><p><a href="https://arxiv.org/html/2612.00985v1">Henry Yuan 的手机界面定位论文</a>把目标是否出现和位置是否准确分开。画几张没有目标按钮的界面，看看系统会不会仍然建议点击。</p>
 <b>端侧</b><p><a href="https://yaoyuanthu.github.io/">姚远的多模态研究</a>和<a href="https://openbmb.cn/newsroom/les-35b-moe-on-device-real-time">面壁团队的 LES</a>带来另一个问题。提前读错了专家，模型还能给出正确结果吗？画出预取和实际路由两条线就能解释。</p>
 </div><a class="cta" href="https://github.com/flicy/local-ai-lab/blob/main/docs/reading.md">继续读论文、项目与练习 ↗</a></article></section>
@@ -129,4 +166,24 @@ function updateWeight(){
 }
 bits.oninput=updateWeight
 updateWeight()
+
+;(()=>{
+const values=[[1, 0, 6.254, null, 52.0, 31.04], [16, 15, 0.311, null, 125.44, 104.68], [32, 31, 0.505, null, 203.77, 92.78], [48, 47, 0.339, 0.257159, 282.1, 102.56], [64, 63, 0.155, null, 360.44, 121.76], [80, 79, 0.051, null, 438.77, 149.04], [96, 95, 0.109, 0.156292, 517.1, 130.4]];
+const node=id=>document.getElementById(id);
+const radios=document.querySelectorAll('#lora-check input');
+function displayRow(col){
+ const [step,n,loss,stored,cx,cy]=values[col];
+ node('val-mark').setAttribute('cx',cx);
+ node('val-mark').setAttribute('cy',cy);
+ node('completed').textContent=n+' 次';
+ node('before-val').textContent='验证损失 '+loss.toFixed(3);
+ node('saved').textContent=step+' 次 · '+(stored===null?'无存档':'有存档');
+ node('after-val').textContent=stored===null?'没有可重载的文件':'重载损失 '+stored.toFixed(6);
+ node('interpret').textContent=step===1?'这一行测的是刚初始化的模型，训练还没做第一次更新。':
+ step===80?'日志中最低的读数对应完成 79 次更新时的权重。那一刻没有保存，也没有测过 80 次更新之后的值。':
+ stored===null?'这次更新后没有存档。切到第 48 或 96 行，比较验证与保存的时点。':
+ '第 '+step+' 次更新改变了权重。这两次测量使用同样的 16 道验证题。';
+}
+radios.forEach((r,i)=>{r.addEventListener('change',()=>displayRow(i));if(r.checked)displayRow(i)})
+})();
 </script></body></html>
