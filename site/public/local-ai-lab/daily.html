@@ -42,10 +42,10 @@ footer{font-weight:600;padding:6px 6px 12px}footer a{display:block;margin-top:8p
 </select></div></nav>
 <main id="lessons">
 <section id="w1"><div class="unit"><small>WEEK 01　 /　DAY 01–07</small><h2>第一次本地推理</h2><p>从输入到输出，先留下可复现证据</p></div><div class="days">
-<article id="d1"><div><a class="day" href="#d1">DAY 01</a><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/weights.md">阅读材料 ↗</a></div><h3>同样 24 层，权重为什么差了一倍多？</h3>
-<p>分别查 qwen 和 minicpm 的 config.json。对照 num_hidden_layers、hidden_size、torch_dtype、tie_word_embeddings。</p><p><b>完成标志</b>　记录两行结果，再用权重文件头核对。两份都是 24 层 BF16，隐藏宽度分别是 896 和 1536。</p><p class="quiz"><b>自测</b>　把 130,560 × 1536 个 BF16 数值另存一份，需要多少 MB？按一百万字节计。</p></article>
-<article id="d2"><div><a class="day" href="#d2">DAY 02</a><a href="https://github.com/flicy/local-ai-lab/blob/main/lab.py">阅读材料 ↗</a></div><h3>你输入的一句话，模型实际看到了什么？</h3>
-<p>把同一个问题依次经过 chat、apply_chat_template 和 encode。用箭头标出每次得到的是对象、文字还是数字。</p><p><b>完成标志</b>　画出从原始提问到输出标签的一条路径，注明系统指令进入的位置。</p><p class="quiz"><b>自测</b>　为什么模板已加过特殊符号，编码时还要检查 add_special_tokens？</p></article>
+<article id="d1"><div><a class="day" href="#d1">DAY 01</a><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/field-test.md">六题诊断 ↗</a></div><h3>听完北京八场分享，我该把哪个任务交给本地小模型？</h3>
+<p>先选一件常返工的事，写下输入、期待输出、出错时由谁处理。对照补测的第 1、2 题，自己先分栏，再看原模型和微调后的答案。最后对比两份模型的层数与精度，记录运行环境。　<a href="https://github.com/flicy/local-ai-lab/blob/main/docs/weights.md">拆解权重 ↗</a></p><p><b>完成标志</b>　留下一张任务卡、两条判分理由和两行模型配置。6 道补测单列，不并入原来的 32 道题。</p><p class="quiz"><b>自测</b>　分词器配置缺失和比较分词效果为什么要分到不同栏目？如果只能自动化其中一步，你会怎样验收？</p></article>
+<article id="d2"><div><a class="day" href="#d2">DAY 02</a><a href="template.html">交互练习 ↗</a></div><h3>同样是 96 个 token，为什么答案变了？</h3>
+<p>先猜第 4 题该归哪栏。把原规则从 system 移到 user，比较两次输入。再用第 1 题沿着 chat、apply_chat_template 和 encode 追一遍消息、文字和编号，不便运行时可打开交互练习。　<a href="https://github.com/flicy/local-ai-lab/blob/main/docs/chat-template.md">复现脚本 ↗</a></p><p><b>完成标志</b>　记录第 4 题两次的输入长度、第一个不同的编号和两版模型的回答。说明只看总长度会漏掉什么。</p><p class="quiz"><b>自测</b>　只传用户问题，模板还会加什么？怎样确认分两步编码和直接分词得到的编号完全相同？</p></article>
 <article id="d3"><div><a class="day" href="#d3">DAY 03</a><a href="https://github.com/flicy/local-ai-lab/blob/main/lab.py">阅读材料 ↗</a></div><h3>跑一次 Qwen，准确率该怎么算？</h3>
 <p>先复制实验目录或备份 results，再跑基线。用输出逐题核对栏目与参考答案，追一条额外解释导致的失分。</p><p><b>完成标志</b>　保留本轮独立的结果文件，列出格式合规数、严格命中数及总题数。</p><p class="quiz"><b>自测</b>　说对了大意，为什么程序仍会判错？</p></article>
 <article id="d4"><div><a class="day" href="#d4">DAY 04</a><a href="https://github.com/flicy/local-ai-lab/blob/main/lab.py">阅读材料 ↗</a></div><h3>换成 MiniCPM，同一道题有何变化？</h3>

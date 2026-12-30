@@ -73,7 +73,7 @@ python lab.py qwen</code></pre><a href="https://github.com/flicy/local-ai-lab/bl
 <section class="block" id="road"><div class="aside"><div class="eyebrow">03 / 学习路线</div><p>12 周 · 每天 1–2 小时</p></div><div><h2>从本地推理到端侧应用</h2><div class="road">
 <b>01–03 周</b><p>运行模型、拆解 token、测量量化和内存开销。</p><b>04–06 周</b><p>做一套可溯源的笔记检索，构造数据并完成微调。</p><b>07–09 周</b><p>用独立样本找出退步的地方，验证助手和多模态阅读。</p><b>10–12 周</b><p>设计只读工具、测试端侧运行、打包可复现实验。</p></div>
 <h3>下一次实验</h3><p>为四个类别另写一组新题，试试只改提示词能追回多少分。记录格式合规率、每类命中和开放问答表现。</p>
-<p><a class="cta" href="daily.html">展开 84 天练习册 →</a>　<a href="#weights">试做首课 ↓</a></p>
+<p><a class="cta" href="daily.html">展开 84 天练习册 →</a>　<a href="#field-test">首课 · 六题诊断 ↓</a>　<a href="template.html">第二课 · 拆开提问 →</a>　<a href="#weights">权重拆解 ↓</a></p>
 <p><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/roadmap.md">完整路线 ↗</a>　<a href="https://github.com/OpenBMB/MiniCPM">MiniCPM ↗</a>　<a href="https://github.com/ml-explore/mlx-lm">MLX LM ↗</a></p></div></section>
 <section class="block" id="research"><div class="aside"><div class="eyebrow">04 / 研究导读</div><p>从一组错题读起<br>6 组练习 · 含复核脚本</p><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/reading.md">完整导读与作者主页 ↗</a></div>
 <article><h2>多答对的 7 道题，进步在哪？</h2>
@@ -88,6 +88,7 @@ python lab.py qwen</code></pre><a href="https://github.com/flicy/local-ai-lab/bl
 <details><summary>展开预期标签与 Mac mini 补测结果</summary>
 <p>甲问如何启动，归部署。乙问怎样比较，归评测。基座都答对了，加 LoRA 后两题都答评测。在针对错题设计的 6 道新题中，基座答对 5 道，加 LoRA 后答对 4 道。这组题只用于排查，不合入前面的 32 题。</p>
 <p><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/field-test.md">查看六题明细和复现脚本 ↗</a></p></details></aside>
+<aside id="chat-template"><h3>同样是 96 个 token，为什么答案变了？</h3><p>把同一句分栏规则从系统消息移到用户消息。第 4 题的输入长度没变，微调模型的答案却从「微调」变成了「评测」。选一道题，在四种输入之间切换，对照原始编号和回答。</p><p><a href="template.html">打开第 2 天的交互练习 →</a></p></aside>
 <h3>带三个问题读原文</h3>
 <div class="road">
 <b>训练</b><p><a href="https://arxiv.org/abs/2404.06395">Shengding Hu、Yuge Tu 等的 MiniCPM 论文</a>怎样用小规模实验做选择？回看我的日志，第 80 步验证损失更低，但我每 48 步才保存一次权重。下一次要先定好怎么选模型。</p>
