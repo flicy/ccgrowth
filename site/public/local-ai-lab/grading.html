@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>「向量查找」算答对吗？ · Local AI Lab</title>
+<meta name="description" content="在手机上给 32 条本地小模型的真实输出判分。比较严格命中、格式合规和添加别名后的归档结果。">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fc;color:#201e4c;font:16px/1.7 system-ui,-apple-system,"PingFang SC",sans-serif;--ink:#201e4c;--blue:#364fa6;--line:#d9dff1;--mint:#73efc4;--green:#086647}
+main,header,footer{width:min(1000px,92%);margin:auto}a{color:var(--blue);font-weight:650;text-underline-offset:.22em}
+header,footer,nav,.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+header,footer{padding:24px 0}header a{text-decoration:none}footer{margin:32px auto;border-top:1px solid var(--line)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,5vw,52px);line-height:1.23;letter-spacing:-.045em;margin:.32em 0}
+h2{font-size:clamp(21px,3vw,27px);line-height:1.45;margin-bottom:10px}p+p{margin-top:.8em}
+small,.kicker{font:700 .8rem/1.7 ui-monospace,monospace;letter-spacing:.055em}.kicker{color:var(--blue)}
+.intro{margin:2em auto}.intro p,footer{color:#505977}
+.prompt{background:var(--ink);color:white;padding:clamp(20px,4vw,38px);border-radius:24px}
+.prompt small,.prompt b{color:var(--mint)}.prompt h2{margin:.6em 0}.prompt p{color:#e5e5ff}
+button,select,label{cursor:pointer;font:inherit;font-weight:650;min-height:46px;border-radius:12px}
+button,select{background:white;color:var(--ink);border:1px solid var(--line);padding:7px 14px}
+button[aria-pressed=true]{background:var(--mint);border-color:var(--mint)}
+button:focus-visible,select:focus-visible,label:focus-within,summary:focus-visible{outline:3px solid #ed8e38;outline-offset:3px}
+nav{justify-content:flex-start;margin:18px 0 10px}#why{min-height:1.7em}
+.panel{padding:clamp(16px,3vw,30px);border:1px solid var(--line);border-radius:22px;margin-top:20px;background:white}
+label{display:flex;align-items:center;gap:10px;padding:10px;background:#eef2ff}input{accent-color:var(--green);width:21px;height:21px;flex-shrink:0}
+.scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.scores div{background:#f2f4ff;border-radius:14px;padding:1em}.scores div:last-child{background:#dcfbef;color:#06543f}
+strong{display:block;font-size:clamp(22px,4vw,38px);font-weight:750;line-height:1.4;font-variant-numeric:tabular-nums}
+#effect{color:var(--green);font-weight:680}summary{cursor:pointer;color:var(--blue);font-weight:700;min-height:44px;margin-top:8px}
+summary+p{padding:12px 16px;border-left:4px solid var(--mint);background:#f4faf9}
+#list{margin-top:16px}.entry{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:.5em}
+.entry small{color:#59627e}.entry h3{font-size:17px}.entry span{display:inline-block;font-size:14px;padding:2px 9px;color:#774217;background:#fff0db;border-radius:8px;margin-right:.5em}
+.entry.ok span{background:#e0f8ef;color:var(--green)}.entry.bad span{color:#943443;background:#ffe9e9}.entry.changed{border-left:4px solid var(--green);padding-left:12px;background:#f4faf9}
+.entry p{font-size:15px;overflow-wrap:anywhere}.entry p+p{margin-top:.35em}
+@media(max-width:680px){.intro{margin:.8em 0 1.5em}.entry{grid-template-columns:1fr}.scores{gap:5px}.scores div{padding:10px 5px;text-align:center;font-size:13px}.scores strong{font-size:21px}header{font-size:14px}nav button{flex:1;padding:6px;font-size:15px}#why{min-height:3.4em}}
+</style></head><body>
+<header><a href="./">← Local AI Lab</a><a href="daily.html#d3">84 天共学 / 03</a></header>
+<main>
+<section class="intro"><div class="kicker">03　/　从模型输出到实际归档</div>
+<h1>「向量查找」算答对吗？</h1>
+<p>一台 Mac mini 上保存的 32 条回答。先判一道题，再试着只改下游程序，观察分数。</p></section>
+<section class="prompt"><small>第 27 题　·　请分到部署、检索、微调、评测中的一栏</small>
+<h2>笔记被改过了要重建向量吗</h2><p>参考栏目　<b>检索</b>　　 模型原话　<b>向量查找</b></p>
+<nav aria-label="按原约定给第 27 题判分"><button aria-pressed="false">答对</button><button aria-pressed="false">选错栏</button><button aria-pressed="false">格式不符</button></nav>
+<p id="why" role="status">只认四个栏目名。你会怎么判？</p></section>
+<section class="panel"><div class="bar"><h2>保留原答，换一种归档方式</h2><button id="reset">重置</button></div>
+<label><input type="checkbox" id="alias">允许一个别名　向量查找 → 检索</label>
+<div class="scores" aria-live="polite"><div>格式合规<strong id="valid">28 / 32</strong></div><div>严格答对<strong id="strict">16 / 32</strong></div><div>最终归对<strong id="routed">16 / 32</strong></div></div>
+<p id="effect" role="status">按原规则，16 条答对，12 条选错栏，4 条格式不符。</p>
+<p>比较前只去掉首尾空白。别名仅匹配完整回答。它是看过这批错题后加的，效果还需要用新题验证。</p>
+<details id="risk"><summary>换个问法，别名还可靠吗？</summary><p>假设有人问「改版后，怎么评估向量查找的命中率？」这里要设计评估方法，预期「评测」。如果仍收到「向量查找」，加了别名的程序会把它送进「检索」。这道假设题没有交给模型，不计入 32 题。</p></details>
+</section>
+<section class="panel"><h2>逐题查账</h2><p>按原始判分筛选。看看第 25 题，它能通过格式检查，仍然进错了抽屉。</p>
+<div class="bar" style="margin-top:14px"><select id="filter" aria-label="按原始判分筛选"><option value="all">全部回答</option><option value="bad">格式不符</option><option value="wrong">选错栏</option><option value="ok">答对</option></select>
+<output id="count" aria-live="polite"></output></div>
+<noscript>请启用 JavaScript 试算，或打开下方原始记录和复算方法。</noscript>
+<div id="list"></div><a href="#">回到第 27 题 ↑</a></section>
+<section class="panel"><h2>在自己电脑上复算</h2><p>基座为 Qwen2.5-0.5B-Instruct。使用对话模板、贪心生成，每题最多 10 个 token。全部为合成题，页面只重算分数。两次独立复跑均逐条复现原回答。</p>
+<p>下载仓库，在根目录用 <code>python3 scripts/grade_routes.py</code> 复算。已安装 MLX 和本地权重时，可加 <code>--rerun</code> 在独立目录重新推理。</p>
+<p><a href="https://github.com/flicy/local-ai-lab/blob/main/docs/grading.md">复算方法与判分表 ↗</a>　<a href="https://github.com/flicy/local-ai-lab/blob/9b199b8e0790593571dc6949060b9cf9a5113215/results/qwen.json">原始回答 ↗</a></p></section>
+</main><footer><a href="template.html">← 上一课 · 拆开提问</a><a href="daily.html#d4">下一课 · 对照 MiniCPM →</a></footer>
+<script>
+const rows=[["为什么上下文越长机器越吃内存", "部署", "部署"],
+["四种类别数量悬殊只算总体准确率够吗", "评测", "评测"],
+["每次只能放一条数据怎么模拟大批次更新", "微调", "部署"],
+["只动很少的参数能学会工单分类吗", "微调", "部署"],
+["我想看到答案对应的原始页码", "检索", "评测"],
+["如何排除考试题在训练时已经出现过", "评测", "评测"],
+["回答多了个句号该不该判错", "评测", "评测"],
+["把权重文件放哪儿才能被运行器识别", "部署", "部署"],
+["启动时报找不到分词器文件", "部署", "部署"],
+["loss一直不降该调步长吗", "微调", "调步长"],
+["搜出来的内容总是跑题", "检索", "部署"],
+["如何压缩权重让它跑在iPhone上", "部署", "部署"],
+["不改参数怎么让回答参考今天的新资料", "检索", "评测"],
+["反传时能不能锁住原模型", "微调", "评测"],
+["想让模型固定输出标签该喂什么例子", "微调", "部署"],
+["能用苹果的图形核心加速生成吗", "部署", "部署"],
+["新加的手册为什么问不到", "检索", "评测"],
+["推理时首字迟迟不出现怎么办", "部署", "评测"],
+["电脑断掉网络还能生成文字吗", "部署", "评测"],
+["召回之后还能对候选段落二次排序吗", "检索", "评测"],
+["怎样知道模型在从没见过的提问上有没有进步", "评测", "评测"],
+["怎么从几百篇日记中挑出最相关的两条", "检索", "检索"],
+["我想统计每个类别漏掉的比例", "评测", "评测"],
+["想看哪些标签最容易互相搞错", "评测", "评测"],
+["上次训练中断了如何恢复权重继续学", "微调", "评测"],
+["把检索关掉再比较得分有什么意义", "评测", "评测"],
+["笔记被改过了要重建向量吗", "检索", "向量查找"],
+["一份80页的PDF应该拆成多长的片段", "检索", "片段"],
+["只让答案部分参与反向传播怎么写", "微调", "微调"],
+["低秩更新中的r怎么取", "微调", "低秩更新中的r"],
+["怎么证明新方案优于旧版本", "评测", "评测"],
+["我的16G机器能装下多大的权重", "部署", "部署"]];
+const $=id=>document.getElementById(id);
+const choices=[...document.querySelectorAll('nav button')];
+const feedback=['人能猜到大意，原程序只接受完整栏目名。它会先拦下这个回答。','选错栏的前提是给了四个栏目之一。这里没有给出合法栏目。','对。按原约定它没通过格式检查。试试下面的开关。'];
+function selectChoice(i){
+  choices.forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));
+  $('why').textContent=feedback[i]||'只认四个栏目名。你会怎么判？';
+}
+choices.forEach((b,i)=>b.onclick=()=>selectChoice(i));
+function render(){
+  const active=$('alias').checked, filter=$('filter').value;
+  let valid=0,strict=0,routed=0;
+  const list=$('list');
+  list.replaceChildren();
+  const make=(tag,parent,content)=>{
+    const node=document.createElement(tag);
+    if(content!==undefined)node.textContent=content;
+    parent.append(node);
+    return node;
+  };
+  rows.forEach(([query,label,output],i)=>{
+    const raw=output.trim(), legal=['部署','检索','微调','评测'].includes(raw);
+    const kind=raw===label?'ok':legal?'wrong':'bad';
+    const answer=active&&raw==='向量查找'?'检索':raw;
+    valid+=Number(legal);strict+=Number(raw===label);routed+=Number(answer===label);
+    if(filter!=='all'&&filter!==kind)return;
+    const entry=make('article',list);
+    entry.className='entry '+kind+(answer!==raw?' changed':'');
+    const left=make('div',entry),right=make('div',entry);
+    make('small',left,'第 '+(i+1)+' 题　·　参考 '+label);
+    make('h3',left,query);
+    make('p',right,'原话　'+output);
+    const detail=make('p',right);
+    make('span',detail,{ok:'答对',wrong:'选错栏',bad:'格式不符'}[kind]);
+    detail.append(answer!==raw?'别名 → '+answer+'，归对':legal?'归入'+answer:'待处理');
+  });
+  $('valid').textContent=valid+' / '+rows.length;
+  $('strict').textContent=strict+' / '+rows.length;
+  $('routed').textContent=routed+' / '+rows.length;
+  $('effect').textContent=active?'只改变了第 27 题的去向。归对比例从 50% 变为 53.125%，模型原话没有变。':'按原规则，16 条答对，12 条选错栏，4 条格式不符。';
+  $('count').textContent='显示 '+list.children.length+' / '+rows.length+' 条';
+}
+$('filter').onchange=$('alias').onchange=render;
+$('reset').onclick=()=>{$('alias').checked=false;$('filter').value='all';$('risk').open=false;selectChoice(-1);render()};
+render();
+</script></body></html>

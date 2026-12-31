@@ -46,8 +46,8 @@ footer{font-weight:600;padding:6px 6px 12px}footer a{display:block;margin-top:8p
 <p>先选一件常返工的事，写下输入、期待输出、出错时由谁处理。对照补测的第 1、2 题，自己先分栏，再看原模型和微调后的答案。最后对比两份模型的层数与精度，记录运行环境。　<a href="https://github.com/flicy/local-ai-lab/blob/main/docs/weights.md">拆解权重 ↗</a></p><p><b>完成标志</b>　留下一张任务卡、两条判分理由和两行模型配置。6 道补测单列，不并入原来的 32 道题。</p><p class="quiz"><b>自测</b>　分词器配置缺失和比较分词效果为什么要分到不同栏目？如果只能自动化其中一步，你会怎样验收？</p></article>
 <article id="d2"><div><a class="day" href="#d2">DAY 02</a><a href="template.html">交互练习 ↗</a></div><h3>同样是 96 个 token，为什么答案变了？</h3>
 <p>先猜第 4 题该归哪栏。把原规则从 system 移到 user，比较两次输入。再用第 1 题沿着 chat、apply_chat_template 和 encode 追一遍消息、文字和编号，不便运行时可打开交互练习。　<a href="https://github.com/flicy/local-ai-lab/blob/main/docs/chat-template.md">复现脚本 ↗</a></p><p><b>完成标志</b>　记录第 4 题两次的输入长度、第一个不同的编号和两版模型的回答。说明只看总长度会漏掉什么。</p><p class="quiz"><b>自测</b>　只传用户问题，模板还会加什么？怎样确认分两步编码和直接分词得到的编号完全相同？</p></article>
-<article id="d3"><div><a class="day" href="#d3">DAY 03</a><a href="https://github.com/flicy/local-ai-lab/blob/main/lab.py">阅读材料 ↗</a></div><h3>跑一次 Qwen，准确率该怎么算？</h3>
-<p>先复制实验目录或备份 results，再跑基线。用输出逐题核对栏目与参考答案，追一条额外解释导致的失分。</p><p><b>完成标志</b>　保留本轮独立的结果文件，列出格式合规数、严格命中数及总题数。</p><p class="quiz"><b>自测</b>　说对了大意，为什么程序仍会判错？</p></article>
+<article id="d3"><div><a class="day" href="#d3">DAY 03</a><a href="grading.html">交互练习 ↗</a></div><h3>「向量查找」算答对吗？给 Qwen 的 32 道题判分</h3>
+<p>先判第 27 题。在交互页开关「向量查找 → 检索」，找出唯一改变的题，再看第 25 题。用脚本复算，已装 MLX 和权重时再用 --rerun 独立重跑。</p><p><b>完成标志</b>　写出合规数、严格答对数、加别名后归对数和总题数。保留复算记录或独立结果，解释为什么分数变化不能证明模型进步。</p><p class="quiz"><b>自测</b>　如果题目问的是怎样评估向量查找的命中率，看到同样的回答，还能直接归入检索吗？</p></article>
 <article id="d4"><div><a class="day" href="#d4">DAY 04</a><a href="https://github.com/flicy/local-ai-lab/blob/main/lab.py">阅读材料 ↗</a></div><h3>换成 MiniCPM，同一道题有何变化？</h3>
 <p>在实验副本运行 MiniCPM，按 query 与上期对齐，各挑一个解释过长和一个分类错误的例子。</p><p><b>完成标志</b>　同一问题保留两列原始输出，写明聊天模板与生成上限。</p><p class="quiz"><b>自测</b>　换了分词器后，相同 token 上限一定代表一样长的回答吗？</p></article>
 <article id="d5"><div><a class="day" href="#d5">DAY 05</a><a href="https://github.com/flicy/local-ai-lab/blob/main/lab.py">阅读材料 ↗</a></div><h3>首字快，整段也会快吗？</h3>
